@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 430" role="img" aria-labelledby="t d">
+  <title id="t">Michael: I make apps easy to make</title>
+  <desc id="d">Four lines of Glide code on the left, and the app screen they make on the right. A purple Rinnegan eye looks out from above the code.</desc>
+  <style>
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:25px;white-space:pre}
+    .s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+    .w{fill:#e8ecef}.g{fill:#5bc8a8}.y{fill:#f2c078}.p{fill:#a99bf0}.d{fill:#8b96a0}
+    .cur{animation:b 1.1s steps(1) infinite}
+    @keyframes b{50%{opacity:0}}
+    .blink{transform-origin:676px 108px;animation:blink 6.5s ease-in-out infinite}
+    .aura{animation:aura 3.2s ease-in-out infinite alternate}
+    @keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.06)}}
+    @keyframes aura{from{opacity:.55}to{opacity:1}}
+    @media (prefers-reduced-motion:reduce){.cur,.blink,.aura{animation:none}}
+  </style>
+  <defs>
+    <radialGradient id="aura"><stop offset="0" stop-color="#8a63d8" stop-opacity=".5"/><stop offset="1" stop-color="#8a63d8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="iris" gradientUnits="userSpaceOnUse" cx="676" cy="94" r="150"><stop offset="0" stop-color="#d9caf6"/><stop offset=".5" stop-color="#a88fdc"/><stop offset="1" stop-color="#6f55a8"/></radialGradient>
+    <clipPath id="eye"><path d="M526 120C572 64 636 32 704 36C764 40 804 64 830 76C804 128 746 156 676 156C616 156 564 142 526 120Z"/></clipPath>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2f7f6b" stop-opacity=".5"/><stop offset="1" stop-color="#2f7f6b" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="1280" height="430" rx="18"/></clipPath>
+    <clipPath id="ph"><path d="M880 58h284a34 34 0 0 1 34 34v338H846V92a34 34 0 0 1 34-34z"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1280" height="430" fill="#0a0e13"/>
+    <ellipse cx="1022" cy="290" rx="430" ry="300" fill="url(#glow)"/>
+
+    <g id="rinne">
+      <ellipse class="aura" cx="676" cy="98" rx="230" ry="130" fill="url(#aura)"/>
+      <g class="blink">
+        <g clip-path="url(#eye)"><rect x="516" y="28" width="320" height="135" fill="url(#iris)"/><g fill="none" stroke="#33214f" stroke-width="3.4"><circle cx="676" cy="94" r="17"/><circle cx="676" cy="94" r="33"/><circle cx="676" cy="94" r="50"/><circle cx="676" cy="94" r="68"/><circle cx="676" cy="94" r="88"/><circle cx="676" cy="94" r="110"/><circle cx="676" cy="94" r="134"/></g><circle cx="676" cy="94" r="7" fill="#150b24"/><path d="M516 28h330v34C766 52 616 40 526 120Z" fill="#1b0f2e" opacity=".38"/><ellipse cx="702" cy="70" rx="11" ry="6" fill="#fff" opacity=".8" transform="rotate(-18 702 70)"/></g>
+        <path d="M526 120C572 64 636 32 704 36C764 40 804 64 830 76C804 128 746 156 676 156C616 156 564 142 526 120Z" fill="none" stroke="#8d73c4" stroke-width="1.5"/>
+        <path d="M518 124C568 62 634 29 704 33C766 37 808 61 848 66C810 76 768 52 703 48C638 45 576 76 518 124Z" fill="#05060a" stroke="#6c549e" stroke-width="1.2"/>
+      </g>
+    </g>
+
+    <text class="m d" x="64" y="92" style="font-size:19px">screens/Michael.glide</text>
+    <g class="m">
+      <text x="64" y="166" class="w"><tspan class="g">Screen</tspan>(Michael)</text>
+      <text x="94" y="216" class="w"><tspan class="g">Title</tspan>(<tspan class="y">"I make apps easy to make"</tspan>) <tspan class="p">{huge}</tspan></text>
+      <text x="94" y="266" class="w"><tspan class="g">Text</tspan>(<tspan class="y">"Languages, web and mobile"</tspan>) <tspan class="p">{gray}</tspan></text>
+      <text x="94" y="316" class="w"><tspan class="g">Button</tspan>(<tspan class="y">"Say hello"</tspan>) → <tspan class="g">Toast</tspan>(<tspan class="y">"Hello!"</tspan>)</text>
+      <rect class="cur" x="94" y="345" width="13" height="29" fill="#5bc8a8"/>
+    </g>
+
+    <path d="M880 58h284a34 34 0 0 1 34 34v360H846V92a34 34 0 0 1 34-34z" fill="#10161d" stroke="#2b3742" stroke-width="2"/>
+    <g clip-path="url(#ph)" class="s">
+      <rect x="982" y="76" width="80" height="8" rx="4" fill="#2b3742"/>
+      <text x="876" y="160" font-size="40" font-weight="700" letter-spacing="-1" fill="#f4f7f8">I make apps</text>
+      <text x="876" y="206" font-size="40" font-weight="700" letter-spacing="-1" fill="#f4f7f8">easy to make</text>
+      <text x="876" y="250" font-size="20" fill="#9aa6b0">Languages, web and mobile</text>
+      <path d="M892 284h260a16 16 0 0 1 16 16v28a16 16 0 0 1-16 16H892a16 16 0 0 1-16-16v-28a16 16 0 0 1 16-16z" fill="#5bc8a8"/>
+      <text x="1022" y="321" font-size="20" font-weight="650" text-anchor="middle" fill="#08110f">Say hello</text>
+    </g>
+  </g>
+</svg>
